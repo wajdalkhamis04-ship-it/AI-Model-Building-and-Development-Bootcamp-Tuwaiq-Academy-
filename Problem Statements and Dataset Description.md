@@ -1,6 +1,6 @@
 # Problem Statements and Dataset Description
 
-Supervised Learning Assignment: Classification and Regression Projects
+Supervised Learning Assignment: Classification Project
 
 ## Classification project: Customer Order Returns
 
@@ -10,17 +10,9 @@ Product returns are costly for an online retailer. They add shipping and handlin
 
 **Target:** `is_returned` (1 = Returned, 0 = Delivered).
 
-## Regression project: Order Value Prediction
-
-### Problem statement
-
-Knowing how much an order is likely to be worth helps with revenue forecasting, inventory planning and identifying high-value customers. This project builds a model that predicts the **value of an order in SAR** from the basket (quantity, product category), the sales channel, payment and promo details, and the customer's profile. Six regression algorithms (Linear Regression, KNN, Decision Tree, Random Forest, Gradient Boosting and SVR) are tuned and compared using MAE, RMSE and R² to identify the best-performing model.
-
-**Target:** `item_subtotal_sar`.
-
 ## Dataset description (the same for both projects)
 
-The projects use two related datasets from the bootcamp, joined on `customer_id`.
+The project use two related datasets from the bootcamp, joined on `customer_id`.
 
 ### 1. customer\_transactions\_challenge.csv
 

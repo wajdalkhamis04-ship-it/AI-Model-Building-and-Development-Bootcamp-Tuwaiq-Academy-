@@ -1,14 +1,6 @@
 # Problem Statements and Dataset Description
 
-Supervised Learning Assignment: Classification and Regression Projects
-
-## Classification project: Customer Order Returns
-
-### Problem statement
-
-Product returns are costly for an online retailer. They add shipping and handling expenses, lose revenue and hurt customer satisfaction. This project builds a model that predicts, for a completed order, whether it will end up **Returned** or **Delivered**, using the order's details and the customer's profile. It is a binary classification problem, and the classes are imbalanced (only about 9% of completed orders are returned). Several supervised algorithms (Logistic Regression, KNN, Decision Tree, Random Forest, Gradient Boosting, SVC and Naive Bayes) are tuned and compared with Accuracy, Precision, Recall, F1-Score, Confusion Matrix and ROC-AUC to find the most suitable model.
-
-**Target:** `is_returned` (1 = Returned, 0 = Delivered).
+Supervised Learning Assignment: Regression Project
 
 ## Regression project: Order Value Prediction
 
